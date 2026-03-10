@@ -1,6 +1,7 @@
 from flask import Flask, render_template, request, redirect
 from pymongo import MongoClient
 from bson.objectid import ObjectId
+import os
 
 app = Flask(__name__)
 
@@ -60,4 +61,4 @@ def update_student(id):
 
     return render_template("update_student.html", student=student)
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(host="0.0.0.0", port=5000)
