@@ -1,0 +1,76 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #a7c1db;
+    margin:0;
+    padding:0;
+    
+}
+
+.container{
+    width:80%;
+    margin:auto;
+    margin-top:20px;
+    background:rgb(190, 168, 189);
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0px 0px 10px rgba(231, 41, 41, 0.1);
+}
+
+h1,h2{
+    text-align:left;
+}
+
+table{
+    width:50%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+table th, table td{
+    padding:12px;
+    border-bottom:1px solid #ddd;
+    text-align:center;
+}
+
+table th{
+    background:#8d41de;
+    color:rgb(229, 207, 229);
+}
+
+button{
+    background:#e94dbd;
+    color:white;
+    border:none;
+    padding:10px 15px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0056b3;
+}
+
+a{
+    text-decoration:rgb(184, 104, 35);
+}
+
+.btn-delete{
+    background:rgb(235, 82, 120);
+    color:white;
+    padding:6px 10px;
+    border-radius:4px;
+}
+
+.btn-edit{
+    background:green;
+    color:white;
+    padding:6px 10px;
+    border-radius:4px;
+}
+
+form input{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    margin-bottom:15px;
+}
